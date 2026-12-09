@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "饮时",
+    "slug": "yinshi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "yinshi",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {},
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

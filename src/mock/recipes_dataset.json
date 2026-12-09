@@ -1,0 +1,4988 @@
+[
+  {
+    "id": "CF-ESP-001",
+    "title": "浓缩咖啡液冰饮",
+    "category": "coffee",
+    "subCategory": "espresso",
+    "iconKey": "espresso",
+    "estimatedTimeText": "3 分钟",
+    "servingsText": "1 杯约 150ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-ESP-001-1",
+        "name": "冰块",
+        "subtitle": "用量可按杯型调整",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "约半杯",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-ESP-001-2",
+        "name": "浓缩咖啡液",
+        "subtitle": "方便型浓缩咖啡液",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 2
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-ESP-001-1",
+        "name": "玻璃杯",
+        "subtitle": "盛装冰饮",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-ESP-001-2",
+        "name": "量勺",
+        "subtitle": "有刻度即可",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-ESP-001-3",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-ESP-001-1",
+        "order": 1,
+        "shortTitle": "准备冰杯",
+        "instruction": "在玻璃杯中加入冰块。",
+        "tip": "冰块不要装得过满，留出搅拌空间。"
+      },
+      {
+        "id": "step-CF-ESP-001-2",
+        "order": 2,
+        "shortTitle": "倒入浓缩咖啡液",
+        "instruction": "量取 30ml 浓缩咖啡液，倒入冰杯。",
+        "tip": "本品为方便型浓缩咖啡液。",
+        "timerKind": "active",
+        "timerSeconds": 60
+      },
+      {
+        "id": "step-CF-ESP-001-3",
+        "order": 3,
+        "shortTitle": "搅拌完成",
+        "instruction": "用搅拌勺轻轻搅拌约 10 秒后直接饮用。",
+        "tip": "如需更清爽，可补少量冷水。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "清凉",
+      "浓郁",
+      "咖啡香"
+    ],
+    "createdAt": 1763596800000,
+    "updatedAt": 1763596800000
+  },
+  {
+    "id": "CF-FRU-001",
+    "title": "橙香气泡咖啡",
+    "category": "coffee",
+    "subCategory": "fruit_coffee",
+    "iconKey": "fruit_coffee",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FRU-001-1",
+        "name": "冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "约半杯",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FRU-001-2",
+        "name": "橙味气泡水",
+        "subtitle": "也可使用其他橙味气泡饮料",
+        "standardAmount": 150,
+        "standardUnit": "ml",
+        "householdMeasure": "约 3/5 杯",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FRU-001-3",
+        "name": "浓缩咖啡液",
+        "subtitle": "方便型浓缩咖啡液",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-FRU-001-4",
+        "name": "橙子",
+        "subtitle": "用于装饰，可省略",
+        "standardAmount": 10,
+        "standardUnit": "g",
+        "householdMeasure": "1 片",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FRU-001-1",
+        "name": "玻璃杯",
+        "subtitle": "建议使用高杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FRU-001-2",
+        "name": "量勺",
+        "subtitle": "有刻度即可",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-FRU-001-3",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-FRU-001-4",
+        "name": "刀",
+        "subtitle": "用于切橙片，可购买预切橙片",
+        "required": false,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FRU-001-1",
+        "order": 1,
+        "shortTitle": "准备冰杯",
+        "instruction": "在玻璃杯中装入冰块。",
+        "tip": "使用高杯，便于展示气泡和橙片。"
+      },
+      {
+        "id": "step-CF-FRU-001-2",
+        "order": 2,
+        "shortTitle": "加入橙味气泡水",
+        "instruction": "沿杯壁缓慢倒入 150ml 橙味气泡水，减少气泡流失。",
+        "tip": "也可换用同类橙味气泡水。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-FRU-001-3",
+        "order": 3,
+        "shortTitle": "加入浓缩咖啡液",
+        "instruction": "将 30ml 浓缩咖啡液缓慢倒在冰块上。",
+        "tip": "缓慢倒入可以得到更清晰的分层。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-FRU-001-4",
+        "order": 4,
+        "shortTitle": "装饰橙片",
+        "instruction": "在杯口放一片橙子，或将橙片漂浮在液面上。",
+        "tip": "橙片主要用于装饰和增加香气，可省略。"
+      },
+      {
+        "id": "step-CF-FRU-001-5",
+        "order": 5,
+        "shortTitle": "轻搅完成",
+        "instruction": "用搅拌勺轻轻搅拌一次，让咖啡和气泡水略微融合后饮用。",
+        "tip": "不要剧烈搅拌，以免气泡快速消失。"
+      }
+    ],
+    "tags": [
+      "橙香",
+      "气泡",
+      "清爽"
+    ],
+    "createdAt": 1763593200000,
+    "updatedAt": 1763593200000
+  },
+  {
+    "id": "AL-GIN-001",
+    "title": "金汤力",
+    "category": "alcohol",
+    "subCategory": "gin",
+    "iconKey": "gin",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-GIN-001-1",
+        "name": "金酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-GIN-001-2",
+        "name": "汤力水",
+        "subtitle": "使用冷藏汤力水",
+        "standardAmount": 135,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-GIN-001-3",
+        "name": "鲜榨青柠汁",
+        "subtitle": "可预留一片青柠作装饰",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-GIN-001-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-GIN-001-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-GIN-001-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯 · 标准配比仍应以 ml 为准",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-GIN-001-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-GIN-001-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。",
+        "tip": "冰块尽量填满杯子"
+      },
+      {
+        "id": "step-AL-GIN-001-2",
+        "order": 2,
+        "shortTitle": "加入金酒",
+        "instruction": "倒入 45ml 金酒。",
+        "tip": "沿杯壁倒入"
+      },
+      {
+        "id": "step-AL-GIN-001-3",
+        "order": 3,
+        "shortTitle": "加入青柠汁",
+        "instruction": "倒入 10ml 鲜榨青柠汁。",
+        "tip": "不要加入青柠籽"
+      },
+      {
+        "id": "step-AL-GIN-001-4",
+        "order": 4,
+        "shortTitle": "加入汤力水",
+        "instruction": "缓慢倒入 135ml 冷藏汤力水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-GIN-001-5",
+        "order": 5,
+        "shortTitle": "轻轻搅拌",
+        "instruction": "用搅拌勺轻轻提拉一次，使原料混合。",
+        "tip": "不要剧烈搅拌",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "清爽",
+      "微苦",
+      "草本"
+    ],
+    "createdAt": 1763589600000,
+    "updatedAt": 1763589600000
+  },
+  {
+    "id": "CF-AME-001",
+    "title": "冻干美式",
+    "category": "coffee",
+    "subCategory": "americano",
+    "iconKey": "americano",
+    "estimatedTimeText": "3 分钟",
+    "servingsText": "1 杯约 205ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-AME-001-1",
+        "name": "冻干美式咖啡",
+        "standardAmount": 3,
+        "standardUnit": "g",
+        "householdMeasure": "约 1 满茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-AME-001-2",
+        "name": "热水",
+        "subtitle": "约 80°C",
+        "standardAmount": 200,
+        "standardUnit": "ml",
+        "householdMeasure": "约 1 杯",
+        "order": 2
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-AME-001-1",
+        "name": "马克杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-AME-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-AME-001-3",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-AME-001-1",
+        "order": 1,
+        "shortTitle": "加入冻干咖啡",
+        "instruction": "在马克杯中加入 3g 冻干美式咖啡。",
+        "tip": "想要更浓时可用 4g。"
+      },
+      {
+        "id": "step-CF-AME-001-2",
+        "order": 2,
+        "shortTitle": "冲入热水",
+        "instruction": "用加热工具烧水，待水温降至约 80°C 后，向马克杯中加入 200ml 热水。",
+        "tip": "过热会影响咖啡香气。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      },
+      {
+        "id": "step-CF-AME-001-3",
+        "order": 3,
+        "shortTitle": "搅拌完成",
+        "instruction": "用搅拌勺搅拌至咖啡完全溶解，按个人口味加入糖。",
+        "tip": "不加糖时口感更清爽。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "清爽",
+      "咖啡香",
+      "无奶"
+    ],
+    "createdAt": 1763586000000,
+    "updatedAt": 1763586000000
+  },
+  {
+    "id": "CF-LAT-001",
+    "title": "经典拿铁",
+    "category": "coffee",
+    "subCategory": "latte",
+    "iconKey": "latte",
+    "estimatedTimeText": "6 分钟",
+    "servingsText": "1 杯约 190ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-LAT-001-1",
+        "name": "冻干咖啡",
+        "standardAmount": 4,
+        "standardUnit": "g",
+        "householdMeasure": "约 2 茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-LAT-001-2",
+        "name": "热水",
+        "subtitle": "约 80°C",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-LAT-001-3",
+        "name": "牛奶",
+        "subtitle": "全脂或低脂牛奶均可",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "约半杯",
+        "order": 3
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-LAT-001-1",
+        "name": "马克杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-LAT-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-LAT-001-3",
+        "name": "奶泡器",
+        "subtitle": "可替代：带盖密封罐 · 用于打发细奶泡",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-LAT-001-4",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-LAT-001-1",
+        "order": 1,
+        "shortTitle": "冲泡咖啡",
+        "instruction": "在马克杯中加入 4g 冻干咖啡，倒入 60ml 约 80°C 热水，用搅拌勺搅拌。",
+        "tip": "先让咖啡完全溶解，再处理牛奶。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-LAT-001-2",
+        "order": 2,
+        "shortTitle": "加热牛奶",
+        "instruction": "用加热工具将 120ml 牛奶加热至温热，不要煮沸。",
+        "tip": "不断搅拌，避免牛奶沸腾。",
+        "timerKind": "active",
+        "timerSeconds": 120
+      },
+      {
+        "id": "step-CF-LAT-001-3",
+        "order": 3,
+        "shortTitle": "打出细奶泡",
+        "instruction": "用奶泡器搅打温热牛奶，形成薄而细密的奶泡。",
+        "tip": "奶泡厚度控制在约 0.5—1cm。",
+        "timerKind": "active",
+        "timerSeconds": 45
+      },
+      {
+        "id": "step-CF-LAT-001-4",
+        "order": 4,
+        "shortTitle": "倒入牛奶",
+        "instruction": "沿杯壁缓慢倒入温热牛奶，让牛奶和咖啡自然分层。",
+        "tip": "最后将少量奶泡铺在表面。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-LAT-001-5",
+        "order": 5,
+        "shortTitle": "完成装杯",
+        "instruction": "按喜好撒少量肉桂粉，即可饮用。",
+        "tip": "肉桂粉可以省略。"
+      }
+    ],
+    "tags": [
+      "奶香",
+      "柔和",
+      "咖啡感"
+    ],
+    "createdAt": 1763582400000,
+    "updatedAt": 1763582400000
+  },
+  {
+    "id": "CF-CAP-001",
+    "title": "摇杯卡布奇诺",
+    "category": "coffee",
+    "subCategory": "cappuccino",
+    "iconKey": "cappuccino",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 225ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-CAP-001-1",
+        "name": "冻干咖啡",
+        "standardAmount": 3,
+        "standardUnit": "g",
+        "householdMeasure": "约 1 满茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-CAP-001-2",
+        "name": "热水",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-CAP-001-3",
+        "name": "牛奶",
+        "subtitle": "全脂牛奶更易打出奶泡",
+        "standardAmount": 190,
+        "standardUnit": "ml",
+        "householdMeasure": "约 4/5 杯",
+        "order": 3
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-CAP-001-1",
+        "name": "马克杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-CAP-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-CAP-001-3",
+        "name": "奶泡器",
+        "subtitle": "可替代：带盖密封罐 · 打发约 35mm 厚奶泡",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-CAP-001-4",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-CAP-001-1",
+        "order": 1,
+        "shortTitle": "冲泡咖啡",
+        "instruction": "将 3g 冻干咖啡与 30ml 热水混合，用搅拌勺搅拌后倒入马克杯。",
+        "tip": "咖啡液要完全溶解。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-CAP-001-2",
+        "order": 2,
+        "shortTitle": "加热牛奶",
+        "instruction": "用加热工具将 190ml 牛奶加热约 1 分钟，并用搅拌勺搅匀。",
+        "tip": "牛奶以温热为准，不要沸腾。",
+        "timerKind": "active",
+        "timerSeconds": 60
+      },
+      {
+        "id": "step-CF-CAP-001-3",
+        "order": 3,
+        "shortTitle": "打出厚奶泡",
+        "instruction": "用奶泡器搅打热牛奶约 2 分钟，目标奶泡厚度约 35mm。",
+        "tip": "没有奶泡器时可使用带盖密封罐摇打。",
+        "timerKind": "active",
+        "timerSeconds": 120
+      },
+      {
+        "id": "step-CF-CAP-001-4",
+        "order": 4,
+        "shortTitle": "倒入奶泡",
+        "instruction": "将打发好的热牛奶和奶泡倒入咖啡中。",
+        "tip": "先倒牛奶，再把厚奶泡铺在顶部。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-CAP-001-5",
+        "order": 5,
+        "shortTitle": "装饰完成",
+        "instruction": "撒少量肉桂粉或无糖可可粉，立即饮用。",
+        "tip": "装饰粉可以省略。"
+      }
+    ],
+    "tags": [
+      "奶香",
+      "蓬松",
+      "咖啡感"
+    ],
+    "createdAt": 1763578800000,
+    "updatedAt": 1763578800000
+  },
+  {
+    "id": "CF-FW-001",
+    "title": "冻干澳白",
+    "category": "coffee",
+    "subCategory": "flat_white",
+    "iconKey": "flat_white",
+    "estimatedTimeText": "7 分钟",
+    "servingsText": "1 杯约 225ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FW-001-1",
+        "name": "冻干咖啡",
+        "standardAmount": 3,
+        "standardUnit": "g",
+        "householdMeasure": "约 1 满茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FW-001-2",
+        "name": "热水",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FW-001-3",
+        "name": "牛奶",
+        "subtitle": "全脂牛奶更易打出细奶泡",
+        "standardAmount": 190,
+        "standardUnit": "ml",
+        "householdMeasure": "约 4/5 杯",
+        "order": 3
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FW-001-1",
+        "name": "咖啡杯",
+        "subtitle": "建议使用较小杯型",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FW-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-FW-001-3",
+        "name": "奶泡器",
+        "subtitle": "可替代：带盖密封罐 · 打发约 15mm 细奶泡",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-FW-001-4",
+        "name": "搅拌勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FW-001-1",
+        "order": 1,
+        "shortTitle": "冲泡咖啡",
+        "instruction": "将 3g 冻干咖啡与 30ml 热水混合，用搅拌勺搅拌后倒入咖啡杯。",
+        "tip": "使用小杯更接近澳白的咖啡与牛奶比例。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-FW-001-2",
+        "order": 2,
+        "shortTitle": "加热并打奶泡",
+        "instruction": "用加热工具将 190ml 牛奶加热约 1 分钟，再用奶泡器搅打约 1 分钟。",
+        "tip": "目标奶泡厚度约 15mm，比卡布奇诺更薄。",
+        "timerKind": "active",
+        "timerSeconds": 120
+      },
+      {
+        "id": "step-CF-FW-001-3",
+        "order": 3,
+        "shortTitle": "缓慢融合",
+        "instruction": "缓慢将打发牛奶倒入咖啡，倒入位置尽量靠近杯子中央。",
+        "tip": "动作过快会使奶泡和咖啡分层不明显。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-FW-001-4",
+        "order": 4,
+        "shortTitle": "完成装杯",
+        "instruction": "倒完后在表面保留一个小奶点，趁热饮用。",
+        "tip": "如奶泡过厚，可先静置数秒再倒。"
+      }
+    ],
+    "tags": [
+      "奶香",
+      "浓郁",
+      "顺滑"
+    ],
+    "createdAt": 1763575200000,
+    "updatedAt": 1763575200000
+  },
+  {
+    "id": "CF-MAC-001",
+    "title": "白巧克力玛奇朵",
+    "category": "coffee",
+    "subCategory": "macchiato",
+    "iconKey": "macchiato",
+    "estimatedTimeText": "10 分钟",
+    "servingsText": "1 杯约 280ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MAC-001-1",
+        "name": "冻干咖啡",
+        "subtitle": "使用风味较浓的冻干咖啡",
+        "standardAmount": 4,
+        "standardUnit": "g",
+        "householdMeasure": "约 2 茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MAC-001-2",
+        "name": "热水",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MAC-001-3",
+        "name": "牛奶",
+        "subtitle": "全脂牛奶或椰奶均可",
+        "standardAmount": 200,
+        "standardUnit": "ml",
+        "householdMeasure": "约 1 杯",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MAC-001-4",
+        "name": "白巧克力",
+        "subtitle": "用于融化后和牛奶混合",
+        "standardAmount": 15,
+        "standardUnit": "g",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MAC-001-1",
+        "name": "马克杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-MAC-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-MAC-001-3",
+        "name": "搅拌杯",
+        "subtitle": "用于放置牛奶和白巧克力",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-MAC-001-4",
+        "name": "奶泡器",
+        "subtitle": "可替代：带盖密封罐 · 用于打发白巧克力牛奶",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      },
+      {
+        "id": "tool-CF-MAC-001-5",
+        "name": "搅拌勺",
+        "subtitle": "用于搅拌牛奶和白巧克力",
+        "required": true,
+        "iconKey": "jar",
+        "order": 5
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MAC-001-1",
+        "order": 1,
+        "shortTitle": "融化白巧克力",
+        "instruction": "用加热工具加热 200ml 牛奶，加入 15g 白巧克力，边加热边用搅拌勺搅拌至融化。",
+        "tip": "使用小火，避免牛奶沸腾。",
+        "timerKind": "active",
+        "timerSeconds": 180
+      },
+      {
+        "id": "step-CF-MAC-001-2",
+        "order": 2,
+        "shortTitle": "打发白巧克力牛奶",
+        "instruction": "将温热的巧克力牛奶倒入搅拌杯，用奶泡器打至起泡。",
+        "tip": "保留一部分奶泡用于顶部。",
+        "timerKind": "active",
+        "timerSeconds": 45
+      },
+      {
+        "id": "step-CF-MAC-001-3",
+        "order": 3,
+        "shortTitle": "制作咖啡基底",
+        "instruction": "将 4g 冻干咖啡与 60ml 热水混合，搅拌至完全溶解。",
+        "tip": "使用浓一些的咖啡液能压住白巧克力的甜味。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-MAC-001-4",
+        "order": 4,
+        "shortTitle": "牛奶入杯",
+        "instruction": "将温热的白巧克力牛奶和部分奶泡倒入马克杯。",
+        "tip": "先倒牛奶，再保留奶泡层。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-MAC-001-5",
+        "order": 5,
+        "shortTitle": "加入咖啡",
+        "instruction": "将咖啡液倒入白巧克力牛奶中，形成分层。",
+        "tip": "可沿杯壁慢慢倒入以保留分层。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-MAC-001-6",
+        "order": 6,
+        "shortTitle": "装饰完成",
+        "instruction": "在表面撒少量白巧克力碎，即可饮用。",
+        "tip": "白巧克力碎可以省略。"
+      }
+    ],
+    "tags": [
+      "白巧",
+      "奶香",
+      "咖啡感"
+    ],
+    "createdAt": 1763571600000,
+    "updatedAt": 1763571600000
+  },
+  {
+    "id": "CF-MOC-001",
+    "title": "咖啡摩卡",
+    "category": "coffee",
+    "subCategory": "mocha",
+    "iconKey": "mocha",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 235ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MOC-001-1",
+        "name": "冻干咖啡",
+        "standardAmount": 4,
+        "standardUnit": "g",
+        "householdMeasure": "约 2 茶匙",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MOC-001-2",
+        "name": "热水",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MOC-001-3",
+        "name": "牛奶",
+        "subtitle": "牛奶或植物奶均可",
+        "standardAmount": 150,
+        "standardUnit": "ml",
+        "householdMeasure": "约 3/5 杯",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MOC-001-4",
+        "name": "巧克力酱",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（略满）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MOC-001-1",
+        "name": "马克杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-MOC-001-2",
+        "name": "加热工具",
+        "subtitle": "使用家中可用的加热设备",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-MOC-001-3",
+        "name": "搅拌杯",
+        "subtitle": "用于打发牛奶",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-CF-MOC-001-4",
+        "name": "奶泡器",
+        "subtitle": "可替代：带盖密封罐 · 用于打发牛奶",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MOC-001-1",
+        "order": 1,
+        "shortTitle": "加热牛奶",
+        "instruction": "用加热工具将 150ml 牛奶加热至温热。",
+        "tip": "不断搅拌，避免牛奶沸腾。",
+        "timerKind": "active",
+        "timerSeconds": 120
+      },
+      {
+        "id": "step-CF-MOC-001-2",
+        "order": 2,
+        "shortTitle": "打奶泡",
+        "instruction": "将温热牛奶倒入搅拌杯，用奶泡器打至起泡。",
+        "tip": "牛奶温度不要过高。",
+        "timerKind": "active",
+        "timerSeconds": 45
+      },
+      {
+        "id": "step-CF-MOC-001-3",
+        "order": 3,
+        "shortTitle": "调匀咖啡基底",
+        "instruction": "在马克杯中混合 4g 冻干咖啡、60ml 热水和 20ml 巧克力酱，搅拌至均匀。",
+        "tip": "巧克力酱先搅开，口感更顺滑。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-MOC-001-4",
+        "order": 4,
+        "shortTitle": "加入奶泡",
+        "instruction": "将打发牛奶倒在咖啡巧克力混合液上。",
+        "tip": "先倒牛奶，再将奶泡铺在表面。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-MOC-001-5",
+        "order": 5,
+        "shortTitle": "装饰完成",
+        "instruction": "按喜好加入少量奶油和无糖可可粉，趁热饮用。",
+        "tip": "奶油和可可粉均可省略。"
+      }
+    ],
+    "tags": [
+      "巧克力",
+      "奶香",
+      "咖啡感"
+    ],
+    "createdAt": 1763568000000,
+    "updatedAt": 1763568000000
+  },
+  {
+    "id": "CF-ESP-002",
+    "title": "双份浓缩咖啡",
+    "category": "coffee",
+    "subCategory": "espresso",
+    "iconKey": "espresso",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 份约 60ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-ESP-002-1",
+        "name": "咖啡豆",
+        "subtitle": "使用咖啡磨豆机研磨成细粉",
+        "standardAmount": 18,
+        "standardUnit": "g",
+        "householdMeasure": "约 2 汤匙（整豆）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-ESP-002-2",
+        "name": "冲泡用水",
+        "subtitle": "用于萃取约 60ml 浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 2
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-ESP-002-1",
+        "name": "意式咖啡机",
+        "subtitle": "需能萃取双份浓缩",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-ESP-002-2",
+        "name": "咖啡磨豆机",
+        "subtitle": "用于细研磨",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-ESP-002-3",
+        "name": "电子秤",
+        "subtitle": "可替代：有刻度的咖啡量勺 · 标准配比仍应以 g 为准",
+        "required": false,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-ESP-002-1",
+        "order": 1,
+        "shortTitle": "准备咖啡粉",
+        "instruction": "用咖啡磨豆机将 18g 咖啡豆研磨成细粉，装入粉碗并铺平。"
+      },
+      {
+        "id": "step-CF-ESP-002-2",
+        "order": 2,
+        "shortTitle": "萃取双份浓缩",
+        "instruction": "启动意式咖啡机，萃取出约 60ml 浓缩咖啡液。",
+        "tip": "约等于两份浓缩",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-ESP-002-3",
+        "order": 3,
+        "shortTitle": "完成",
+        "instruction": "停止萃取，将浓缩咖啡倒入小杯后饮用。"
+      }
+    ],
+    "tags": [
+      "浓郁",
+      "咖啡香",
+      "无奶"
+    ],
+    "createdAt": 1763564400000,
+    "updatedAt": 1763564400000
+  },
+  {
+    "id": "CF-AME-002",
+    "title": "冰美式",
+    "category": "coffee",
+    "subCategory": "americano",
+    "iconKey": "americano",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-AME-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 2 份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-AME-002-2",
+        "name": "冷水",
+        "subtitle": "可使用冷藏饮用水",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-AME-002-3",
+        "name": "冰块",
+        "subtitle": "冰块大小会影响占杯体积",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 3
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-AME-002-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-AME-002-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-AME-002-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "将 100g 冰块放入玻璃杯。",
+        "tip": "杯子留出加水空间"
+      },
+      {
+        "id": "step-CF-AME-002-2",
+        "order": 2,
+        "shortTitle": "加入冷水",
+        "instruction": "倒入 140ml 冷水。",
+        "tip": "使用冷藏饮用水更清凉"
+      },
+      {
+        "id": "step-CF-AME-002-3",
+        "order": 3,
+        "shortTitle": "加入浓缩",
+        "instruction": "缓慢倒入 60ml 浓缩咖啡液。",
+        "tip": "沿杯壁倒入"
+      },
+      {
+        "id": "step-CF-AME-002-4",
+        "order": 4,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅匀后饮用。",
+        "tip": "不添加牛奶"
+      }
+    ],
+    "tags": [
+      "清爽",
+      "咖啡香",
+      "无奶"
+    ],
+    "createdAt": 1763560800000,
+    "updatedAt": 1763560800000
+  },
+  {
+    "id": "CF-LAT-002",
+    "title": "冰拿铁",
+    "category": "coffee",
+    "subCategory": "latte",
+    "iconKey": "latte",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 310ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-LAT-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-LAT-002-2",
+        "name": "冷牛奶",
+        "subtitle": "可用燕麦奶替代",
+        "standardAmount": 180,
+        "standardUnit": "ml",
+        "householdMeasure": "3/4 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-LAT-002-3",
+        "name": "冰块",
+        "subtitle": "杯子留出加入液体的空间",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 3
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-LAT-002-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-LAT-002-2",
+        "name": "量杯",
+        "subtitle": "可替代：有刻度的杯子",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-LAT-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-LAT-002-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "将 100g 冰块放入玻璃杯。"
+      },
+      {
+        "id": "step-CF-LAT-002-2",
+        "order": 2,
+        "shortTitle": "倒入牛奶",
+        "instruction": "倒入 180ml 冷牛奶。",
+        "tip": "先倒牛奶更易分层"
+      },
+      {
+        "id": "step-CF-LAT-002-3",
+        "order": 3,
+        "shortTitle": "加入咖啡",
+        "instruction": "缓慢倒入 30ml 浓缩咖啡液。",
+        "tip": "沿杯壁倒入形成分层"
+      },
+      {
+        "id": "step-CF-LAT-002-4",
+        "order": 4,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅拌后饮用。",
+        "tip": "不要快速搅出大量泡沫",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "奶香",
+      "清凉",
+      "咖啡感"
+    ],
+    "createdAt": 1763557200000,
+    "updatedAt": 1763557200000
+  },
+  {
+    "id": "CF-CAP-002",
+    "title": "可可卡布奇诺",
+    "category": "coffee",
+    "subCategory": "cappuccino",
+    "iconKey": "cappuccino",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 230ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-CAP-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-CAP-002-2",
+        "name": "热牛奶",
+        "subtitle": "加热至温热但不沸腾",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-CAP-002-3",
+        "name": "厚奶泡",
+        "subtitle": "奶泡量高于拿铁",
+        "standardAmount": 80,
+        "standardUnit": "ml",
+        "householdMeasure": "1/3 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-CAP-002-4",
+        "name": "无糖可可粉",
+        "subtitle": "用于表面装饰",
+        "standardAmount": 3,
+        "standardUnit": "g",
+        "householdMeasure": "1 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-CAP-002-1",
+        "name": "马克杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-CAP-002-2",
+        "name": "细筛网",
+        "subtitle": "可替代：小滤网 · 用于撒可可粉",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-CAP-002-1",
+        "order": 1,
+        "shortTitle": "准备浓缩",
+        "instruction": "将 30ml 浓缩咖啡液倒入马克杯。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-CAP-002-2",
+        "order": 2,
+        "shortTitle": "加入热牛奶",
+        "instruction": "倒入 120ml 热牛奶。",
+        "tip": "牛奶温度约 60—65℃"
+      },
+      {
+        "id": "step-CF-CAP-002-3",
+        "order": 3,
+        "shortTitle": "加入厚奶泡",
+        "instruction": "将 80ml 厚奶泡铺在饮品上层。",
+        "tip": "奶泡明显厚于拿铁"
+      },
+      {
+        "id": "step-CF-CAP-002-4",
+        "order": 4,
+        "shortTitle": "撒可可粉",
+        "instruction": "将 3g 无糖可可粉均匀撒在奶泡表面。",
+        "tip": "薄薄一层即可"
+      },
+      {
+        "id": "step-CF-CAP-002-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "整理表面后饮用。"
+      }
+    ],
+    "tags": [
+      "奶香",
+      "可可",
+      "蓬松"
+    ],
+    "createdAt": 1763553600000,
+    "updatedAt": 1763553600000
+  },
+  {
+    "id": "CF-FW-002",
+    "title": "榛果澳白",
+    "category": "coffee",
+    "subCategory": "flat_white",
+    "iconKey": "flat_white",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 220ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FW-002-1",
+        "name": "双份浓缩咖啡液",
+        "subtitle": "双份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FW-002-2",
+        "name": "温热绵密牛奶",
+        "subtitle": "奶泡细密且量少",
+        "standardAmount": 150,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FW-002-3",
+        "name": "奶泡",
+        "subtitle": "薄薄覆盖表面",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-FW-002-4",
+        "name": "榛果糖浆",
+        "subtitle": "可先倒入杯底",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FW-002-1",
+        "name": "厚壁杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FW-002-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺 · 用于混合榛果糖浆",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FW-002-1",
+        "order": 1,
+        "shortTitle": "准备杯底",
+        "instruction": "将 10ml 榛果糖浆倒入厚壁杯。"
+      },
+      {
+        "id": "step-CF-FW-002-2",
+        "order": 2,
+        "shortTitle": "加入双份浓缩",
+        "instruction": "将 60ml 双份浓缩咖啡液倒入杯中。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-FW-002-3",
+        "order": 3,
+        "shortTitle": "加入牛奶",
+        "instruction": "倒入 150ml 温热绵密牛奶。",
+        "tip": "牛奶应细滑且没有粗大泡沫"
+      },
+      {
+        "id": "step-CF-FW-002-4",
+        "order": 4,
+        "shortTitle": "加入薄奶泡",
+        "instruction": "在表面覆盖 10ml 薄奶泡。",
+        "tip": "几乎无厚奶泡"
+      },
+      {
+        "id": "step-CF-FW-002-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅匀后饮用。"
+      }
+    ],
+    "tags": [
+      "榛果",
+      "奶香",
+      "浓郁"
+    ],
+    "createdAt": 1763550000000,
+    "updatedAt": 1763550000000
+  },
+  {
+    "id": "CF-MAC-002",
+    "title": "焦糖玛奇朵",
+    "category": "coffee",
+    "subCategory": "macchiato",
+    "iconKey": "macchiato",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 210ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MAC-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MAC-002-2",
+        "name": "热牛奶",
+        "subtitle": "用于形成液体层",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MAC-002-3",
+        "name": "奶泡",
+        "subtitle": "铺在牛奶上层",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MAC-002-4",
+        "name": "焦糖酱",
+        "subtitle": "用于表面装饰",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MAC-002-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量约 210ml 的杯子 · 便于展示分层",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MAC-002-1",
+        "order": 1,
+        "shortTitle": "准备杯中牛奶",
+        "instruction": "将 120ml 热牛奶倒入玻璃杯。",
+        "tip": "牛奶温度约 60—65℃"
+      },
+      {
+        "id": "step-CF-MAC-002-2",
+        "order": 2,
+        "shortTitle": "加入奶泡",
+        "instruction": "将 30ml 奶泡铺在牛奶上层。"
+      },
+      {
+        "id": "step-CF-MAC-002-3",
+        "order": 3,
+        "shortTitle": "加入浓缩",
+        "instruction": "将 30ml 浓缩咖啡液缓慢倒在奶泡上。",
+        "tip": "保持缓慢倒入",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-MAC-002-4",
+        "order": 4,
+        "shortTitle": "加入焦糖",
+        "instruction": "将 10ml 焦糖酱淋在表面。",
+        "tip": "饮用前再搅拌"
+      }
+    ],
+    "tags": [
+      "焦糖",
+      "奶香",
+      "咖啡感"
+    ],
+    "createdAt": 1763546400000,
+    "updatedAt": 1763546400000
+  },
+  {
+    "id": "CF-MOC-002",
+    "title": "冰摩卡",
+    "category": "coffee",
+    "subCategory": "mocha",
+    "iconKey": "mocha",
+    "estimatedTimeText": "7 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MOC-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MOC-002-2",
+        "name": "冷牛奶",
+        "subtitle": "与巧克力酱混合",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MOC-002-3",
+        "name": "巧克力酱",
+        "subtitle": "可先用少量牛奶化开",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MOC-002-4",
+        "name": "冰块",
+        "subtitle": "加入玻璃杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MOC-002-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-MOC-002-2",
+        "name": "量杯",
+        "subtitle": "可替代：有刻度的杯子",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-MOC-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MOC-002-1",
+        "order": 1,
+        "shortTitle": "混合巧克力与牛奶",
+        "instruction": "将 20ml 巧克力酱加入 140ml 冷牛奶，用搅拌勺搅拌至顺滑。",
+        "tip": "避免巧克力酱结块"
+      },
+      {
+        "id": "step-CF-MOC-002-2",
+        "order": 2,
+        "shortTitle": "冰杯",
+        "instruction": "将 100g 冰块放入玻璃杯。"
+      },
+      {
+        "id": "step-CF-MOC-002-3",
+        "order": 3,
+        "shortTitle": "加入巧克力牛奶",
+        "instruction": "将混合好的巧克力牛奶倒入杯中。"
+      },
+      {
+        "id": "step-CF-MOC-002-4",
+        "order": 4,
+        "shortTitle": "加入浓缩并搅拌",
+        "instruction": "倒入 30ml 浓缩咖啡液，用搅拌勺轻轻搅拌后饮用。",
+        "tip": "沿杯壁倒入更易分层",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "巧克力",
+      "清凉",
+      "奶香"
+    ],
+    "createdAt": 1763542800000,
+    "updatedAt": 1763542800000
+  },
+  {
+    "id": "CF-FRU-002",
+    "title": "柠檬气泡美式",
+    "category": "coffee",
+    "subCategory": "fruit_coffee",
+    "iconKey": "fruit_coffee",
+    "estimatedTimeText": "6 分钟",
+    "servingsText": "1 杯约 295ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FRU-002-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 2 份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FRU-002-2",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "可过滤掉果肉和籽",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FRU-002-3",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-FRU-002-4",
+        "name": "冰块",
+        "subtitle": "冰块尽量填满杯子",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FRU-002-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FRU-002-2",
+        "name": "量杯",
+        "subtitle": "可替代：有刻度的杯子",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-FRU-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FRU-002-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "将 100g 冰块放入玻璃杯。"
+      },
+      {
+        "id": "step-CF-FRU-002-2",
+        "order": 2,
+        "shortTitle": "加入柠檬汁",
+        "instruction": "倒入 15ml 鲜榨柠檬汁。",
+        "tip": "过滤掉果肉和籽"
+      },
+      {
+        "id": "step-CF-FRU-002-3",
+        "order": 3,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 120ml 苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-CF-FRU-002-4",
+        "order": 4,
+        "shortTitle": "加入浓缩并搅拌",
+        "instruction": "倒入 60ml 浓缩咖啡液，用搅拌勺轻轻搅拌后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "柠檬",
+      "气泡",
+      "清爽"
+    ],
+    "createdAt": 1763539200000,
+    "updatedAt": 1763539200000
+  },
+  {
+    "id": "AL-VOD-001",
+    "title": "伏特加苏打",
+    "category": "alcohol",
+    "subCategory": "vodka",
+    "iconKey": "vodka",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-VOD-001-1",
+        "name": "伏特加",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 40,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-VOD-001-2",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-VOD-001-3",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-VOD-001-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-VOD-001-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-VOD-001-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯 · 标准配比仍应以 ml 为准",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-VOD-001-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-VOD-001-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-VOD-001-2",
+        "order": 2,
+        "shortTitle": "加入伏特加和柠檬汁",
+        "instruction": "倒入 40ml 伏特加和 10ml 鲜榨柠檬汁。",
+        "tip": "沿杯壁倒入"
+      },
+      {
+        "id": "step-AL-VOD-001-3",
+        "order": 3,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 140ml 冷藏苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-VOD-001-4",
+        "order": 4,
+        "shortTitle": "轻轻搅拌",
+        "instruction": "用搅拌勺轻轻提拉一次后饮用。",
+        "tip": "不要剧烈搅拌",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "清爽",
+      "干爽",
+      "柠檬香"
+    ],
+    "createdAt": 1763535600000,
+    "updatedAt": 1763535600000
+  },
+  {
+    "id": "AL-VOD-002",
+    "title": "莫斯科骡子",
+    "category": "alcohol",
+    "subCategory": "vodka",
+    "iconKey": "vodka",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-VOD-002-1",
+        "name": "伏特加",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-VOD-002-2",
+        "name": "姜汁啤酒",
+        "subtitle": "使用冷藏姜汁啤酒",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-VOD-002-3",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-VOD-002-4",
+        "name": "糖浆",
+        "subtitle": "根据姜汁啤酒甜度调整",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-VOD-002-5",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-VOD-002-1",
+        "name": "铜杯",
+        "subtitle": "可替代：高球杯 · 铜杯用于保持低温",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-VOD-002-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-VOD-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-VOD-002-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在铜杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-VOD-002-2",
+        "order": 2,
+        "shortTitle": "加入伏特加",
+        "instruction": "倒入 45ml 伏特加。"
+      },
+      {
+        "id": "step-AL-VOD-002-3",
+        "order": 3,
+        "shortTitle": "加入青柠汁和糖浆",
+        "instruction": "倒入 10ml 青柠汁和 10ml 糖浆。"
+      },
+      {
+        "id": "step-AL-VOD-002-4",
+        "order": 4,
+        "shortTitle": "加入姜汁啤酒",
+        "instruction": "缓慢倒入 120ml 冷藏姜汁啤酒。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-VOD-002-5",
+        "order": 5,
+        "shortTitle": "轻轻搅拌",
+        "instruction": "用搅拌勺轻轻混合后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "姜香",
+      "清爽",
+      "微酸"
+    ],
+    "createdAt": 1763532000000,
+    "updatedAt": 1763532000000
+  },
+  {
+    "id": "AL-GIN-002",
+    "title": "汤姆柯林斯",
+    "category": "alcohol",
+    "subCategory": "gin",
+    "iconKey": "gin",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-GIN-002-1",
+        "name": "金酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-GIN-002-2",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-GIN-002-3",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-GIN-002-4",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-GIN-002-5",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-GIN-002-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯 · 用于短时摇和",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-GIN-002-2",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-GIN-002-3",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-GIN-002-4",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      },
+      {
+        "id": "tool-AL-GIN-002-5",
+        "name": "搅拌勺",
+        "subtitle": "用于最后轻轻搅拌",
+        "required": true,
+        "iconKey": "jar",
+        "order": 5
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-GIN-002-1",
+        "order": 1,
+        "shortTitle": "摇和酒液",
+        "instruction": "在加冰雪克杯中加入 45ml 金酒、20ml 柠檬汁和 15ml 糖浆。",
+        "tip": "先让雪克杯充分冷却"
+      },
+      {
+        "id": "step-AL-GIN-002-2",
+        "order": 2,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并短时摇和。",
+        "tip": "摇和后杯壁应出现水雾",
+        "timerKind": "active",
+        "timerSeconds": 10
+      },
+      {
+        "id": "step-AL-GIN-002-3",
+        "order": 3,
+        "shortTitle": "滤入冰杯",
+        "instruction": "在高球杯中加入 100g 冰块，用滤冰器将酒液滤入杯中。"
+      },
+      {
+        "id": "step-AL-GIN-002-4",
+        "order": 4,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 120ml 冷藏苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-GIN-002-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅拌，可加柠檬片装饰后饮用。",
+        "tip": "柠檬片不计入标准用量",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "柠檬",
+      "清爽",
+      "微甜"
+    ],
+    "createdAt": 1763528400000,
+    "updatedAt": 1763528400000
+  },
+  {
+    "id": "AL-RUM-001",
+    "title": "莫吉托",
+    "category": "alcohol",
+    "subCategory": "rum",
+    "iconKey": "rum",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-RUM-001-1",
+        "name": "白朗姆酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-RUM-001-2",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-RUM-001-3",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-RUM-001-4",
+        "name": "新鲜薄荷叶",
+        "subtitle": "留少量用于装饰",
+        "standardAmount": 5,
+        "standardUnit": "g",
+        "householdMeasure": "1 小把（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-RUM-001-5",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 5
+      },
+      {
+        "id": "ing-AL-RUM-001-6",
+        "name": "冰块",
+        "subtitle": "尽量使用碎冰或大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 6
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-RUM-001-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-RUM-001-2",
+        "name": "捣棒",
+        "subtitle": "可替代：长柄勺背面 · 用于轻压薄荷叶",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-RUM-001-3",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-RUM-001-4",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-RUM-001-1",
+        "order": 1,
+        "shortTitle": "处理薄荷和糖浆",
+        "instruction": "将 5g 薄荷叶和 15ml 糖浆放入高球杯。",
+        "tip": "保留少量薄荷叶用于装饰"
+      },
+      {
+        "id": "step-AL-RUM-001-2",
+        "order": 2,
+        "shortTitle": "轻压薄荷",
+        "instruction": "用捣棒轻压薄荷叶释放香气。",
+        "tip": "不要将薄荷叶捣碎",
+        "timerKind": "active",
+        "timerSeconds": 10
+      },
+      {
+        "id": "step-AL-RUM-001-3",
+        "order": 3,
+        "shortTitle": "加入朗姆酒和青柠",
+        "instruction": "倒入 45ml 白朗姆酒和 20ml 青柠汁。"
+      },
+      {
+        "id": "step-AL-RUM-001-4",
+        "order": 4,
+        "shortTitle": "加入冰块",
+        "instruction": "加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-RUM-001-5",
+        "order": 5,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 120ml 冷藏苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-RUM-001-6",
+        "order": 6,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅拌，并用剩余薄荷叶装饰。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "薄荷",
+      "清爽",
+      "青柠"
+    ],
+    "createdAt": 1763524800000,
+    "updatedAt": 1763524800000
+  },
+  {
+    "id": "AL-RUM-002",
+    "title": "自由古巴",
+    "category": "alcohol",
+    "subCategory": "rum",
+    "iconKey": "rum",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-RUM-002-1",
+        "name": "白朗姆酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-RUM-002-2",
+        "name": "可乐",
+        "subtitle": "使用冷藏可乐",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-RUM-002-3",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-RUM-002-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-RUM-002-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-RUM-002-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-RUM-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-RUM-002-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-RUM-002-2",
+        "order": 2,
+        "shortTitle": "加入朗姆酒",
+        "instruction": "倒入 45ml 白朗姆酒。"
+      },
+      {
+        "id": "step-AL-RUM-002-3",
+        "order": 3,
+        "shortTitle": "加入青柠汁",
+        "instruction": "倒入 10ml 鲜榨青柠汁。"
+      },
+      {
+        "id": "step-AL-RUM-002-4",
+        "order": 4,
+        "shortTitle": "加入可乐并搅拌",
+        "instruction": "缓慢倒入 140ml 冷藏可乐，用搅拌勺轻轻搅拌后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "可乐",
+      "青柠",
+      "清爽"
+    ],
+    "createdAt": 1763521200000,
+    "updatedAt": 1763521200000
+  },
+  {
+    "id": "AL-TEQ-001",
+    "title": "玛格丽特",
+    "category": "alcohol",
+    "subCategory": "tequila",
+    "iconKey": "tequila",
+    "estimatedTimeText": "7 分钟",
+    "servingsText": "1 杯约 150ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-TEQ-001-1",
+        "name": "龙舌兰",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-TEQ-001-2",
+        "name": "橙味利口酒",
+        "subtitle": "橙味利口酒",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-TEQ-001-3",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-TEQ-001-4",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 5,
+        "standardUnit": "ml",
+        "householdMeasure": "1 茶匙（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-TEQ-001-5",
+        "name": "冰块",
+        "subtitle": "用于摇和和冰杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-TEQ-001-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-TEQ-001-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-TEQ-001-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-TEQ-001-4",
+        "name": "鸡尾酒杯",
+        "subtitle": "可替代：容量约 150ml 的高脚杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-TEQ-001-1",
+        "order": 1,
+        "shortTitle": "冷却雪克杯",
+        "instruction": "在雪克杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-TEQ-001-2",
+        "order": 2,
+        "shortTitle": "加入原料",
+        "instruction": "倒入 45ml 龙舌兰、20ml 橙味利口酒、20ml 青柠汁和 5ml 糖浆。"
+      },
+      {
+        "id": "step-AL-TEQ-001-3",
+        "order": 3,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并摇和。",
+        "tip": "杯壁出现水雾即可",
+        "timerKind": "active",
+        "timerSeconds": 15
+      },
+      {
+        "id": "step-AL-TEQ-001-4",
+        "order": 4,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将酒液滤入鸡尾酒杯后饮用。"
+      }
+    ],
+    "tags": [
+      "酸爽",
+      "柑橘",
+      "酒感明显"
+    ],
+    "createdAt": 1763517600000,
+    "updatedAt": 1763517600000
+  },
+  {
+    "id": "AL-TEQ-002",
+    "title": "帕洛玛",
+    "category": "alcohol",
+    "subCategory": "tequila",
+    "iconKey": "tequila",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-TEQ-002-1",
+        "name": "龙舌兰",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-TEQ-002-2",
+        "name": "西柚汽水",
+        "subtitle": "使用冷藏西柚汽水",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-TEQ-002-3",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-TEQ-002-4",
+        "name": "盐",
+        "subtitle": "用于杯口装饰",
+        "standardAmount": 1,
+        "standardUnit": "g",
+        "householdMeasure": "1 小撮（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-TEQ-002-5",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-TEQ-002-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-TEQ-002-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-TEQ-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-TEQ-002-1",
+        "order": 1,
+        "shortTitle": "准备杯口",
+        "instruction": "用少量盐轻擦杯口边缘。",
+        "tip": "盐量按 1g 记录"
+      },
+      {
+        "id": "step-AL-TEQ-002-2",
+        "order": 2,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-TEQ-002-3",
+        "order": 3,
+        "shortTitle": "加入龙舌兰和青柠汁",
+        "instruction": "倒入 45ml 龙舌兰和 10ml 青柠汁。"
+      },
+      {
+        "id": "step-AL-TEQ-002-4",
+        "order": 4,
+        "shortTitle": "加入西柚汽水并搅拌",
+        "instruction": "倒入 140ml 西柚汽水，用搅拌勺轻轻搅拌后饮用。",
+        "tip": "减少气泡流失",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "西柚",
+      "清爽",
+      "微苦"
+    ],
+    "createdAt": 1763514000000,
+    "updatedAt": 1763514000000
+  },
+  {
+    "id": "AL-WHI-001",
+    "title": "威士忌苏打",
+    "category": "alcohol",
+    "subCategory": "whiskey",
+    "iconKey": "whiskey",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-WHI-001-1",
+        "name": "威士忌",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-WHI-001-2",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-WHI-001-3",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-WHI-001-4",
+        "name": "柠檬皮",
+        "subtitle": "用于杯口装饰",
+        "standardAmount": 1,
+        "standardUnit": "g",
+        "householdMeasure": "1 小片（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-WHI-001-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-WHI-001-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-WHI-001-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-WHI-001-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-WHI-001-2",
+        "order": 2,
+        "shortTitle": "加入威士忌",
+        "instruction": "倒入 45ml 威士忌。"
+      },
+      {
+        "id": "step-AL-WHI-001-3",
+        "order": 3,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 140ml 冷藏苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-WHI-001-4",
+        "order": 4,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅拌，可挤压 1g 柠檬皮增加香气。",
+        "tip": "柠檬皮不计入基准配比",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "橡木香",
+      "清爽",
+      "酒感明显"
+    ],
+    "createdAt": 1763510400000,
+    "updatedAt": 1763510400000
+  },
+  {
+    "id": "AL-WHI-002",
+    "title": "古典鸡尾酒",
+    "category": "alcohol",
+    "subCategory": "whiskey",
+    "iconKey": "whiskey",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 160ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-WHI-002-1",
+        "name": "威士忌",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-WHI-002-2",
+        "name": "糖浆",
+        "subtitle": "根据口味使用",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-WHI-002-3",
+        "name": "安高天娜苦精",
+        "subtitle": "苦精用量较小",
+        "standardAmount": 3,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-WHI-002-4",
+        "name": "冰块",
+        "subtitle": "用于搅拌和成杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-WHI-002-5",
+        "name": "橙皮",
+        "subtitle": "用于表面香气装饰",
+        "standardAmount": 2,
+        "standardUnit": "g",
+        "householdMeasure": "1 小片（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-WHI-002-1",
+        "name": "调酒杯",
+        "subtitle": "可替代：容量足够的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-WHI-002-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-WHI-002-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-WHI-002-4",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      },
+      {
+        "id": "tool-AL-WHI-002-5",
+        "name": "古典杯",
+        "subtitle": "可替代：容量相近的厚底杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 5
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-WHI-002-1",
+        "order": 1,
+        "shortTitle": "混合糖浆和苦精",
+        "instruction": "在调酒杯中加入 10ml 糖浆和 3ml 苦精。"
+      },
+      {
+        "id": "step-AL-WHI-002-2",
+        "order": 2,
+        "shortTitle": "加入威士忌",
+        "instruction": "倒入 60ml 威士忌。"
+      },
+      {
+        "id": "step-AL-WHI-002-3",
+        "order": 3,
+        "shortTitle": "加入冰块",
+        "instruction": "加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-WHI-002-4",
+        "order": 4,
+        "shortTitle": "搅拌",
+        "instruction": "用搅拌勺持续搅拌。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-AL-WHI-002-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用滤冰器滤入加冰古典杯，挤压 2g 橙皮后饮用。",
+        "tip": "橙皮不计入基准配比"
+      }
+    ],
+    "tags": [
+      "橡木香",
+      "微甜",
+      "苦香"
+    ],
+    "createdAt": 1763506800000,
+    "updatedAt": 1763506800000
+  },
+  {
+    "id": "AL-BRA-001",
+    "title": "白兰地苏打",
+    "category": "alcohol",
+    "subCategory": "brandy",
+    "iconKey": "brandy",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 杯约 290ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-BRA-001-1",
+        "name": "白兰地",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-BRA-001-2",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 140,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-BRA-001-3",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-BRA-001-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-BRA-001-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-BRA-001-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-BRA-001-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-BRA-001-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-BRA-001-2",
+        "order": 2,
+        "shortTitle": "加入白兰地和柠檬汁",
+        "instruction": "倒入 45ml 白兰地和 10ml 鲜榨柠檬汁。"
+      },
+      {
+        "id": "step-AL-BRA-001-3",
+        "order": 3,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 140ml 冷藏苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-AL-BRA-001-4",
+        "order": 4,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅拌后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "果香",
+      "清爽",
+      "微酸"
+    ],
+    "createdAt": 1763503200000,
+    "updatedAt": 1763503200000
+  },
+  {
+    "id": "AL-BRA-002",
+    "title": "边车",
+    "category": "alcohol",
+    "subCategory": "brandy",
+    "iconKey": "brandy",
+    "estimatedTimeText": "7 分钟",
+    "servingsText": "1 杯约 150ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-BRA-002-1",
+        "name": "白兰地",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-BRA-002-2",
+        "name": "橙味利口酒",
+        "subtitle": "橙味利口酒",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-BRA-002-3",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-BRA-002-4",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 5,
+        "standardUnit": "ml",
+        "householdMeasure": "1 茶匙（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-BRA-002-5",
+        "name": "冰块",
+        "subtitle": "用于摇和和冰杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-BRA-002-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-BRA-002-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-BRA-002-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-BRA-002-4",
+        "name": "鸡尾酒杯",
+        "subtitle": "可替代：容量约 150ml 的高脚杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-BRA-002-1",
+        "order": 1,
+        "shortTitle": "冷却雪克杯",
+        "instruction": "在雪克杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-BRA-002-2",
+        "order": 2,
+        "shortTitle": "加入原料",
+        "instruction": "倒入 45ml 白兰地、20ml 橙味利口酒、20ml 柠檬汁和 5ml 糖浆。"
+      },
+      {
+        "id": "step-AL-BRA-002-3",
+        "order": 3,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并摇和。",
+        "tip": "杯壁出现水雾即可",
+        "timerKind": "active",
+        "timerSeconds": 15
+      },
+      {
+        "id": "step-AL-BRA-002-4",
+        "order": 4,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将酒液滤入鸡尾酒杯后饮用。"
+      }
+    ],
+    "tags": [
+      "柑橘",
+      "酸甜",
+      "酒感明显"
+    ],
+    "createdAt": 1763499600000,
+    "updatedAt": 1763499600000
+  },
+  {
+    "id": "CF-ESP-003",
+    "title": "里斯特雷托",
+    "category": "coffee",
+    "subCategory": "espresso",
+    "iconKey": "espresso",
+    "estimatedTimeText": "4 分钟",
+    "servingsText": "1 份约 25ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-ESP-003-1",
+        "name": "咖啡豆",
+        "subtitle": "使用咖啡磨豆机研磨成细粉",
+        "standardAmount": 18,
+        "standardUnit": "g",
+        "householdMeasure": "约 2 汤匙（整豆）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-ESP-003-2",
+        "name": "冲泡用水",
+        "subtitle": "用于萃取约 25ml 咖啡液",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 2
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-ESP-003-1",
+        "name": "意式咖啡机",
+        "subtitle": "需能进行短时高压萃取",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-ESP-003-2",
+        "name": "咖啡磨豆机",
+        "subtitle": "用于更细研磨",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-ESP-003-3",
+        "name": "电子秤",
+        "subtitle": "可替代：有刻度的咖啡量勺 · 标准配比仍应以 g 为准",
+        "required": false,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-ESP-003-1",
+        "order": 1,
+        "shortTitle": "准备咖啡粉",
+        "instruction": "用咖啡磨豆机将 18g 咖啡豆研磨成细粉，装入粉碗并铺平。",
+        "tip": "研磨度比常规浓缩更细"
+      },
+      {
+        "id": "step-CF-ESP-003-2",
+        "order": 2,
+        "shortTitle": "短时萃取",
+        "instruction": "启动意式咖啡机，以较短时间萃取约 25ml 咖啡液。",
+        "tip": "避免过度萃取苦味",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-CF-ESP-003-3",
+        "order": 3,
+        "shortTitle": "完成",
+        "instruction": "停止萃取后立即饮用。"
+      }
+    ],
+    "tags": [
+      "浓郁",
+      "浓缩",
+      "无奶"
+    ],
+    "createdAt": 1763496000000,
+    "updatedAt": 1763496000000
+  },
+  {
+    "id": "CF-AME-003",
+    "title": "长黑咖啡",
+    "category": "coffee",
+    "subCategory": "americano",
+    "iconKey": "americano",
+    "estimatedTimeText": "3 分钟",
+    "servingsText": "1 杯约 180ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-AME-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 2 份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-AME-003-2",
+        "name": "热水",
+        "subtitle": "水温约 85—90℃",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-AME-003-1",
+        "name": "加热工具",
+        "subtitle": "使用加热工具烧水",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-AME-003-2",
+        "name": "咖啡杯",
+        "subtitle": "可替代：容量约 180ml 的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-AME-003-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": false,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-AME-003-1",
+        "order": 1,
+        "shortTitle": "准备热水",
+        "instruction": "用加热工具烧水，将 120ml 热水倒入咖啡杯。",
+        "tip": "水温约 85—90℃"
+      },
+      {
+        "id": "step-CF-AME-003-2",
+        "order": 2,
+        "shortTitle": "萃取浓缩",
+        "instruction": "将 60ml 浓缩咖啡液缓慢倒在热水上。",
+        "tip": "约等于两份浓缩",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-AME-003-3",
+        "order": 3,
+        "shortTitle": "完成",
+        "instruction": "将浓缩咖啡缓慢倒在热水上后饮用。",
+        "tip": "保留表面咖啡油脂"
+      }
+    ],
+    "tags": [
+      "浓郁",
+      "咖啡香",
+      "无奶"
+    ],
+    "createdAt": 1763492400000,
+    "updatedAt": 1763492400000
+  },
+  {
+    "id": "CF-LAT-003",
+    "title": "香草拿铁",
+    "category": "coffee",
+    "subCategory": "latte",
+    "iconKey": "latte",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 240ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-LAT-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-LAT-003-2",
+        "name": "热牛奶",
+        "subtitle": "加热至温热但不沸腾",
+        "standardAmount": 180,
+        "standardUnit": "ml",
+        "householdMeasure": "3/4 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-LAT-003-3",
+        "name": "奶泡",
+        "subtitle": "薄奶泡",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-LAT-003-4",
+        "name": "香草糖浆",
+        "subtitle": "先倒入杯底",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-LAT-003-1",
+        "name": "马克杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-LAT-003-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺 · 用于混合香草糖浆",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-LAT-003-1",
+        "order": 1,
+        "shortTitle": "准备杯底",
+        "instruction": "将 10ml 香草糖浆倒入马克杯。"
+      },
+      {
+        "id": "step-CF-LAT-003-2",
+        "order": 2,
+        "shortTitle": "准备浓缩",
+        "instruction": "将 30ml 浓缩咖啡液倒入杯中。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-LAT-003-3",
+        "order": 3,
+        "shortTitle": "加入热牛奶",
+        "instruction": "倒入 180ml 热牛奶。",
+        "tip": "牛奶温度约 60—65℃"
+      },
+      {
+        "id": "step-CF-LAT-003-4",
+        "order": 4,
+        "shortTitle": "加入奶泡",
+        "instruction": "将 20ml 薄奶泡铺在表面。"
+      },
+      {
+        "id": "step-CF-LAT-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻混合后饮用。"
+      }
+    ],
+    "tags": [
+      "香草",
+      "奶香",
+      "柔和"
+    ],
+    "createdAt": 1763488800000,
+    "updatedAt": 1763488800000
+  },
+  {
+    "id": "CF-CAP-003",
+    "title": "肉桂卡布奇诺",
+    "category": "coffee",
+    "subCategory": "cappuccino",
+    "iconKey": "cappuccino",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 230ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-CAP-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-CAP-003-2",
+        "name": "热牛奶",
+        "subtitle": "加热至温热但不沸腾",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-CAP-003-3",
+        "name": "厚奶泡",
+        "subtitle": "奶泡明显厚于拿铁",
+        "standardAmount": 80,
+        "standardUnit": "ml",
+        "householdMeasure": "1/3 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-CAP-003-4",
+        "name": "肉桂粉",
+        "subtitle": "用于表面装饰",
+        "standardAmount": 2,
+        "standardUnit": "g",
+        "householdMeasure": "1 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-CAP-003-1",
+        "name": "马克杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-CAP-003-2",
+        "name": "细筛网",
+        "subtitle": "可替代：小滤网 · 用于撒肉桂粉",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-CAP-003-1",
+        "order": 1,
+        "shortTitle": "准备浓缩",
+        "instruction": "将 30ml 浓缩咖啡液倒入马克杯。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-CAP-003-2",
+        "order": 2,
+        "shortTitle": "加入热牛奶",
+        "instruction": "倒入 120ml 热牛奶。",
+        "tip": "牛奶温度约 60—65℃"
+      },
+      {
+        "id": "step-CF-CAP-003-3",
+        "order": 3,
+        "shortTitle": "加入厚奶泡",
+        "instruction": "将 80ml 厚奶泡铺在饮品上层。",
+        "tip": "奶泡明显厚于拿铁"
+      },
+      {
+        "id": "step-CF-CAP-003-4",
+        "order": 4,
+        "shortTitle": "撒肉桂粉",
+        "instruction": "用细筛网或小勺将 2g 肉桂粉均匀撒在奶泡表面。",
+        "tip": "薄薄一层即可"
+      },
+      {
+        "id": "step-CF-CAP-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "整理表面后饮用。"
+      }
+    ],
+    "tags": [
+      "肉桂",
+      "奶香",
+      "蓬松"
+    ],
+    "createdAt": 1763485200000,
+    "updatedAt": 1763485200000
+  },
+  {
+    "id": "CF-FW-003",
+    "title": "香草澳白",
+    "category": "coffee",
+    "subCategory": "flat_white",
+    "iconKey": "flat_white",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 220ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FW-003-1",
+        "name": "双份浓缩咖啡液",
+        "subtitle": "双份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FW-003-2",
+        "name": "温热绵密牛奶",
+        "subtitle": "奶泡细密且量少",
+        "standardAmount": 150,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FW-003-3",
+        "name": "奶泡",
+        "subtitle": "薄薄覆盖表面",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-FW-003-4",
+        "name": "香草糖浆",
+        "subtitle": "先倒入杯底",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FW-003-1",
+        "name": "厚壁杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FW-003-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺 · 用于混合香草糖浆",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FW-003-1",
+        "order": 1,
+        "shortTitle": "准备杯底",
+        "instruction": "将 10ml 香草糖浆倒入厚壁杯。"
+      },
+      {
+        "id": "step-CF-FW-003-2",
+        "order": 2,
+        "shortTitle": "准备双份浓缩",
+        "instruction": "将 60ml 双份浓缩咖啡液倒入杯中。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-FW-003-3",
+        "order": 3,
+        "shortTitle": "加入牛奶",
+        "instruction": "倒入 150ml 温热绵密牛奶。",
+        "tip": "牛奶应细滑且没有粗大泡沫"
+      },
+      {
+        "id": "step-CF-FW-003-4",
+        "order": 4,
+        "shortTitle": "加入薄奶泡",
+        "instruction": "在表面覆盖 10ml 薄奶泡。",
+        "tip": "几乎无厚奶泡"
+      },
+      {
+        "id": "step-CF-FW-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅匀后饮用。"
+      }
+    ],
+    "tags": [
+      "香草",
+      "奶香",
+      "浓郁"
+    ],
+    "createdAt": 1763481600000,
+    "updatedAt": 1763481600000
+  },
+  {
+    "id": "CF-MAC-003",
+    "title": "冰焦糖玛奇朵",
+    "category": "coffee",
+    "subCategory": "macchiato",
+    "iconKey": "macchiato",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 300ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MAC-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MAC-003-2",
+        "name": "冷牛奶",
+        "subtitle": "使用冷藏牛奶",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MAC-003-3",
+        "name": "奶泡",
+        "subtitle": "可使用冷奶泡",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MAC-003-4",
+        "name": "香草糖浆",
+        "subtitle": "先倒入杯底",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-CF-MAC-003-5",
+        "name": "焦糖酱",
+        "subtitle": "用于表面装饰",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 5
+      },
+      {
+        "id": "ing-CF-MAC-003-6",
+        "name": "冰块",
+        "subtitle": "加入玻璃杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 6
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MAC-003-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量约 300ml 的杯子 · 便于展示分层",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-MAC-003-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MAC-003-1",
+        "order": 1,
+        "shortTitle": "准备杯底",
+        "instruction": "将 10ml 香草糖浆倒入玻璃杯。"
+      },
+      {
+        "id": "step-CF-MAC-003-2",
+        "order": 2,
+        "shortTitle": "冰杯并加奶",
+        "instruction": "加入 100g 冰块和 120ml 冷牛奶。"
+      },
+      {
+        "id": "step-CF-MAC-003-3",
+        "order": 3,
+        "shortTitle": "加入奶泡",
+        "instruction": "将 30ml 奶泡铺在牛奶上层。"
+      },
+      {
+        "id": "step-CF-MAC-003-4",
+        "order": 4,
+        "shortTitle": "加入浓缩",
+        "instruction": "将 30ml 浓缩咖啡液缓慢倒在奶泡上。",
+        "tip": "保持缓慢倒入",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-MAC-003-5",
+        "order": 5,
+        "shortTitle": "加入焦糖",
+        "instruction": "将 10ml 焦糖酱淋在表面，饮用前用搅拌勺轻轻搅拌。"
+      }
+    ],
+    "tags": [
+      "焦糖",
+      "奶香",
+      "清凉"
+    ],
+    "createdAt": 1763478000000,
+    "updatedAt": 1763478000000
+  },
+  {
+    "id": "CF-MOC-003",
+    "title": "白巧克力摩卡",
+    "category": "coffee",
+    "subCategory": "mocha",
+    "iconKey": "mocha",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 235ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-MOC-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 1 份浓缩",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-MOC-003-2",
+        "name": "热牛奶",
+        "subtitle": "与白巧克力酱混合",
+        "standardAmount": 160,
+        "standardUnit": "ml",
+        "householdMeasure": "2/3 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-MOC-003-3",
+        "name": "白巧克力酱",
+        "subtitle": "可先与少量热牛奶化开",
+        "standardAmount": 25,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-MOC-003-4",
+        "name": "奶泡",
+        "subtitle": "覆盖在饮品表面",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-MOC-003-1",
+        "name": "马克杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-MOC-003-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺 · 用于混合白巧克力酱",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-MOC-003-1",
+        "order": 1,
+        "shortTitle": "融化白巧克力酱",
+        "instruction": "将 25ml 白巧克力酱、少量热牛奶和 20ml 奶泡放入马克杯，用搅拌勺搅拌至顺滑。",
+        "tip": "避免白巧克力酱结块"
+      },
+      {
+        "id": "step-CF-MOC-003-2",
+        "order": 2,
+        "shortTitle": "加入牛奶",
+        "instruction": "倒入剩余热牛奶，使总牛奶量约为 160ml。",
+        "tip": "牛奶温度约 60—65℃"
+      },
+      {
+        "id": "step-CF-MOC-003-3",
+        "order": 3,
+        "shortTitle": "加入浓缩",
+        "instruction": "将 30ml 浓缩咖啡液倒入白巧克力牛奶中。",
+        "timerKind": "active",
+        "timerSeconds": 30
+      },
+      {
+        "id": "step-CF-MOC-003-4",
+        "order": 4,
+        "shortTitle": "加入奶泡",
+        "instruction": "在表面加入 20ml 奶泡。"
+      },
+      {
+        "id": "step-CF-MOC-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅匀后饮用。"
+      }
+    ],
+    "tags": [
+      "白巧克力",
+      "奶香",
+      "咖啡感"
+    ],
+    "createdAt": 1763474400000,
+    "updatedAt": 1763474400000
+  },
+  {
+    "id": "CF-FRU-003",
+    "title": "西柚冰美式",
+    "category": "coffee",
+    "subCategory": "fruit_coffee",
+    "iconKey": "fruit_coffee",
+    "estimatedTimeText": "6 分钟",
+    "servingsText": "1 杯约 340ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-CF-FRU-003-1",
+        "name": "浓缩咖啡液",
+        "subtitle": "约 2 份浓缩",
+        "standardAmount": 60,
+        "standardUnit": "ml",
+        "householdMeasure": "4 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-CF-FRU-003-2",
+        "name": "西柚汁",
+        "subtitle": "可使用鲜榨西柚汁",
+        "standardAmount": 100,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-CF-FRU-003-3",
+        "name": "苏打水",
+        "subtitle": "使用冷藏苏打水",
+        "standardAmount": 80,
+        "standardUnit": "ml",
+        "householdMeasure": "1/3 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-CF-FRU-003-4",
+        "name": "冰块",
+        "subtitle": "冰块尽量填满杯子",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-CF-FRU-003-1",
+        "name": "玻璃杯",
+        "subtitle": "可替代：容量相近的杯子",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-CF-FRU-003-2",
+        "name": "量杯",
+        "subtitle": "可替代：有刻度的杯子",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-CF-FRU-003-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-CF-FRU-003-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "将 100g 冰块放入玻璃杯。"
+      },
+      {
+        "id": "step-CF-FRU-003-2",
+        "order": 2,
+        "shortTitle": "加入西柚汁",
+        "instruction": "倒入 100ml 西柚汁。",
+        "tip": "可提前过滤果肉"
+      },
+      {
+        "id": "step-CF-FRU-003-3",
+        "order": 3,
+        "shortTitle": "加入苏打水",
+        "instruction": "缓慢倒入 80ml 苏打水。",
+        "tip": "减少气泡流失"
+      },
+      {
+        "id": "step-CF-FRU-003-4",
+        "order": 4,
+        "shortTitle": "加入浓缩并搅拌",
+        "instruction": "倒入 60ml 浓缩咖啡液，用搅拌勺轻轻搅拌后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "西柚",
+      "微苦",
+      "清爽"
+    ],
+    "createdAt": 1763470800000,
+    "updatedAt": 1763470800000
+  },
+  {
+    "id": "AL-VOD-003",
+    "title": "海风",
+    "category": "alcohol",
+    "subCategory": "vodka",
+    "iconKey": "vodka",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 360ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-VOD-003-1",
+        "name": "伏特加",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 40,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-VOD-003-2",
+        "name": "蔓越莓汁",
+        "subtitle": "使用冷藏果汁",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-VOD-003-3",
+        "name": "西柚汁",
+        "subtitle": "可使用鲜榨西柚汁",
+        "standardAmount": 100,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-VOD-003-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-VOD-003-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-VOD-003-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-VOD-003-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-VOD-003-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-VOD-003-2",
+        "order": 2,
+        "shortTitle": "加入伏特加",
+        "instruction": "倒入 40ml 伏特加。"
+      },
+      {
+        "id": "step-AL-VOD-003-3",
+        "order": 3,
+        "shortTitle": "加入果汁",
+        "instruction": "倒入 120ml 蔓越莓汁和 100ml 西柚汁。"
+      },
+      {
+        "id": "step-AL-VOD-003-4",
+        "order": 4,
+        "shortTitle": "完成",
+        "instruction": "用搅拌勺轻轻搅匀后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "果香",
+      "清爽",
+      "微酸"
+    ],
+    "createdAt": 1763467200000,
+    "updatedAt": 1763467200000
+  },
+  {
+    "id": "AL-GIN-003",
+    "title": "尼格罗尼",
+    "category": "alcohol",
+    "subCategory": "gin",
+    "iconKey": "gin",
+    "estimatedTimeText": "7 分钟",
+    "servingsText": "1 杯约 150ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-GIN-003-1",
+        "name": "金酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-GIN-003-2",
+        "name": "金巴利",
+        "subtitle": "苦味利口酒",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-GIN-003-3",
+        "name": "甜味美思",
+        "subtitle": "用于平衡苦味",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-GIN-003-4",
+        "name": "橙皮",
+        "subtitle": "用于表面香气装饰",
+        "standardAmount": 2,
+        "standardUnit": "g",
+        "householdMeasure": "1 小片（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-GIN-003-5",
+        "name": "冰块",
+        "subtitle": "用于搅拌和成杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-GIN-003-1",
+        "name": "调酒杯",
+        "subtitle": "可替代：容量足够的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-GIN-003-2",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-GIN-003-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-GIN-003-4",
+        "name": "古典杯",
+        "subtitle": "可替代：容量相近的厚底杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-GIN-003-1",
+        "order": 1,
+        "shortTitle": "冷却调酒杯",
+        "instruction": "在调酒杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-GIN-003-2",
+        "order": 2,
+        "shortTitle": "加入三种酒",
+        "instruction": "倒入 30ml 金酒、30ml 金巴利和 30ml 甜味美思。"
+      },
+      {
+        "id": "step-AL-GIN-003-3",
+        "order": 3,
+        "shortTitle": "搅拌",
+        "instruction": "用搅拌勺持续搅拌，使酒液冷却并混合。",
+        "timerKind": "active",
+        "timerSeconds": 20
+      },
+      {
+        "id": "step-AL-GIN-003-4",
+        "order": 4,
+        "shortTitle": "冰古典杯",
+        "instruction": "在古典杯中加入少量冰块。",
+        "tip": "杯子容量约 150ml"
+      },
+      {
+        "id": "step-AL-GIN-003-5",
+        "order": 5,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将调酒杯中的酒液滤入古典杯。"
+      },
+      {
+        "id": "step-AL-GIN-003-6",
+        "order": 6,
+        "shortTitle": "完成",
+        "instruction": "挤压 2g 橙皮释放香气后饮用。",
+        "tip": "橙皮不计入饮用液量"
+      }
+    ],
+    "tags": [
+      "苦味",
+      "草本",
+      "柑橘"
+    ],
+    "createdAt": 1763463600000,
+    "updatedAt": 1763463600000
+  },
+  {
+    "id": "AL-RUM-003",
+    "title": "得其利",
+    "category": "alcohol",
+    "subCategory": "rum",
+    "iconKey": "rum",
+    "estimatedTimeText": "5 分钟",
+    "servingsText": "1 杯约 120ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-RUM-003-1",
+        "name": "白朗姆酒",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-RUM-003-2",
+        "name": "鲜榨青柠汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-RUM-003-3",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 10,
+        "standardUnit": "ml",
+        "householdMeasure": "2 茶匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-RUM-003-4",
+        "name": "冰块",
+        "subtitle": "用于摇和和冰杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-RUM-003-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-RUM-003-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-RUM-003-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-RUM-003-4",
+        "name": "鸡尾酒杯",
+        "subtitle": "可替代：容量约 120ml 的高脚杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-RUM-003-1",
+        "order": 1,
+        "shortTitle": "冷却雪克杯",
+        "instruction": "在雪克杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-RUM-003-2",
+        "order": 2,
+        "shortTitle": "加入原料",
+        "instruction": "倒入 45ml 白朗姆酒、20ml 青柠汁和 10ml 糖浆。"
+      },
+      {
+        "id": "step-AL-RUM-003-3",
+        "order": 3,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并摇和。",
+        "tip": "杯壁出现水雾即可",
+        "timerKind": "active",
+        "timerSeconds": 15
+      },
+      {
+        "id": "step-AL-RUM-003-4",
+        "order": 4,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将酒液滤入鸡尾酒杯后饮用。"
+      }
+    ],
+    "tags": [
+      "酸爽",
+      "清爽",
+      "甘蔗香"
+    ],
+    "createdAt": 1763460000000,
+    "updatedAt": 1763460000000
+  },
+  {
+    "id": "AL-TEQ-003",
+    "title": "龙舌兰日出",
+    "category": "alcohol",
+    "subCategory": "tequila",
+    "iconKey": "tequila",
+    "estimatedTimeText": "6 分钟",
+    "servingsText": "1 杯约 280ml",
+    "difficulty": "入门",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-TEQ-003-1",
+        "name": "龙舌兰",
+        "subtitle": "常见酒精度约 40%",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-TEQ-003-2",
+        "name": "橙汁",
+        "subtitle": "可使用鲜榨橙汁",
+        "standardAmount": 120,
+        "standardUnit": "ml",
+        "householdMeasure": "1/2 杯（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-TEQ-003-3",
+        "name": "红石榴糖浆",
+        "subtitle": "最后缓慢加入",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-TEQ-003-4",
+        "name": "冰块",
+        "subtitle": "尽量使用大冰块",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 4
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-TEQ-003-1",
+        "name": "高球杯",
+        "subtitle": "可替代：容量相近的玻璃杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-TEQ-003-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-TEQ-003-3",
+        "name": "搅拌勺",
+        "subtitle": "可替代：长柄勺",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-TEQ-003-1",
+        "order": 1,
+        "shortTitle": "冰杯",
+        "instruction": "在高球杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-TEQ-003-2",
+        "order": 2,
+        "shortTitle": "加入龙舌兰和橙汁",
+        "instruction": "倒入 45ml 龙舌兰和 120ml 橙汁。"
+      },
+      {
+        "id": "step-AL-TEQ-003-3",
+        "order": 3,
+        "shortTitle": "轻轻搅拌",
+        "instruction": "用搅拌勺轻轻搅拌，使龙舌兰和橙汁混合。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      },
+      {
+        "id": "step-AL-TEQ-003-4",
+        "order": 4,
+        "shortTitle": "加入红石榴糖浆",
+        "instruction": "将 15ml 红石榴糖浆缓慢倒入杯底。",
+        "tip": "倒入后不要快速搅拌，以保留渐层"
+      },
+      {
+        "id": "step-AL-TEQ-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "饮用前可轻轻提拉一次，形成渐层效果。"
+      }
+    ],
+    "tags": [
+      "橙香",
+      "果甜",
+      "酒感明显"
+    ],
+    "createdAt": 1763456400000,
+    "updatedAt": 1763456400000
+  },
+  {
+    "id": "AL-WHI-003",
+    "title": "威士忌酸",
+    "category": "alcohol",
+    "subCategory": "whiskey",
+    "iconKey": "whiskey",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 160ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-WHI-003-1",
+        "name": "威士忌",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 45,
+        "standardUnit": "ml",
+        "householdMeasure": "3 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-WHI-003-2",
+        "name": "鲜榨柠檬汁",
+        "subtitle": "过滤果肉和籽",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-WHI-003-3",
+        "name": "糖浆",
+        "subtitle": "用于平衡酸味",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-WHI-003-4",
+        "name": "巴氏杀菌蛋清",
+        "subtitle": "使用可生食或巴氏杀菌蛋清",
+        "standardAmount": 15,
+        "standardUnit": "ml",
+        "householdMeasure": "1 汤匙（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-WHI-003-5",
+        "name": "冰块",
+        "subtitle": "用于摇和和冰杯",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-WHI-003-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-WHI-003-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-WHI-003-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-WHI-003-4",
+        "name": "古典杯",
+        "subtitle": "可替代：容量相近的厚底杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-WHI-003-1",
+        "order": 1,
+        "shortTitle": "冷却雪克杯",
+        "instruction": "在雪克杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-WHI-003-2",
+        "order": 2,
+        "shortTitle": "加入全部原料",
+        "instruction": "倒入 45ml 威士忌、20ml 柠檬汁、15ml 糖浆和 15ml 蛋清。",
+        "tip": "先确认蛋清来源可安全食用"
+      },
+      {
+        "id": "step-AL-WHI-003-3",
+        "order": 3,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并充分摇和。",
+        "tip": "使蛋清形成细密泡沫",
+        "timerKind": "active",
+        "timerSeconds": 15
+      },
+      {
+        "id": "step-AL-WHI-003-4",
+        "order": 4,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将酒液滤入加冰古典杯。"
+      },
+      {
+        "id": "step-AL-WHI-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "静置片刻使泡沫稳定后饮用。",
+        "timerKind": "active",
+        "timerSeconds": 10
+      }
+    ],
+    "tags": [
+      "酸甜",
+      "绵密",
+      "橡木香"
+    ],
+    "createdAt": 1763452800000,
+    "updatedAt": 1763452800000
+  },
+  {
+    "id": "AL-BRA-003",
+    "title": "白兰地亚历山大",
+    "category": "alcohol",
+    "subCategory": "brandy",
+    "iconKey": "brandy",
+    "estimatedTimeText": "8 分钟",
+    "servingsText": "1 杯约 130ml",
+    "difficulty": "进阶",
+    "authorId": "system",
+    "visibility": "public",
+    "reviewStatus": "approved",
+    "ingredients": [
+      {
+        "id": "ing-AL-BRA-003-1",
+        "name": "白兰地",
+        "subtitle": "酒精度待核对",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 1
+      },
+      {
+        "id": "ing-AL-BRA-003-2",
+        "name": "深色可可利口酒",
+        "subtitle": "可可风味利口酒",
+        "standardAmount": 20,
+        "standardUnit": "ml",
+        "householdMeasure": "1.5 汤匙（约）",
+        "order": 2
+      },
+      {
+        "id": "ing-AL-BRA-003-3",
+        "name": "淡奶油",
+        "subtitle": "使用冷藏淡奶油",
+        "standardAmount": 30,
+        "standardUnit": "ml",
+        "householdMeasure": "2 汤匙（约）",
+        "order": 3
+      },
+      {
+        "id": "ing-AL-BRA-003-4",
+        "name": "肉豆蔻粉",
+        "subtitle": "用于表面装饰",
+        "standardAmount": 0.5,
+        "standardUnit": "g",
+        "householdMeasure": "1 小撮（约）",
+        "order": 4
+      },
+      {
+        "id": "ing-AL-BRA-003-5",
+        "name": "冰块",
+        "subtitle": "用于摇和",
+        "standardAmount": 100,
+        "standardUnit": "g",
+        "householdMeasure": "1 杯（约）",
+        "order": 5
+      }
+    ],
+    "tools": [
+      {
+        "id": "tool-AL-BRA-003-1",
+        "name": "雪克杯",
+        "subtitle": "可替代：带盖密封杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 1
+      },
+      {
+        "id": "tool-AL-BRA-003-2",
+        "name": "量酒器",
+        "subtitle": "可替代：有刻度的量杯",
+        "required": false,
+        "iconKey": "jar",
+        "order": 2
+      },
+      {
+        "id": "tool-AL-BRA-003-3",
+        "name": "滤冰器",
+        "subtitle": "可替代：细滤网",
+        "required": true,
+        "iconKey": "jar",
+        "order": 3
+      },
+      {
+        "id": "tool-AL-BRA-003-4",
+        "name": "鸡尾酒杯",
+        "subtitle": "可替代：容量约 130ml 的高脚杯",
+        "required": true,
+        "iconKey": "jar",
+        "order": 4
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-AL-BRA-003-1",
+        "order": 1,
+        "shortTitle": "冷却雪克杯",
+        "instruction": "在雪克杯中加入 100g 冰块。"
+      },
+      {
+        "id": "step-AL-BRA-003-2",
+        "order": 2,
+        "shortTitle": "加入原料",
+        "instruction": "倒入 30ml 白兰地、20ml 深色可可利口酒和 30ml 淡奶油。"
+      },
+      {
+        "id": "step-AL-BRA-003-3",
+        "order": 3,
+        "shortTitle": "摇匀",
+        "instruction": "盖紧雪克杯并摇和。",
+        "tip": "奶油应充分混合",
+        "timerKind": "active",
+        "timerSeconds": 15
+      },
+      {
+        "id": "step-AL-BRA-003-4",
+        "order": 4,
+        "shortTitle": "滤冰成杯",
+        "instruction": "用滤冰器将酒液滤入鸡尾酒杯。"
+      },
+      {
+        "id": "step-AL-BRA-003-5",
+        "order": 5,
+        "shortTitle": "完成",
+        "instruction": "在表面撒 0.5g 肉豆蔻粉后饮用。",
+        "tip": "薄薄一层即可"
+      }
+    ],
+    "tags": [
+      "奶油",
+      "可可",
+      "果香"
+    ],
+    "createdAt": 1763449200000,
+    "updatedAt": 1763449200000
+  }
+]
